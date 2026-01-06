@@ -1,0 +1,12 @@
+header. nav. ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+   
+}
+header nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}

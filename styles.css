@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+header nav ul li a {
+    text-decoration: none;
+    color: black;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-image: url(a/hero-dev-portfolio-resources/images/header_bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+
+
+}
+header{
+    width: 1140px;
+    height: 100px;
+    background-color: #b79b9b;
+    margin: 0 auto;
+    background-image: url(a/hero-dev-portfolio-resources/images/developer.png);
+    background-repeat: no-repeat;
+    background-position: left;
+
+}
+#About-section {
+    height: 700px;
+    width: 1140px;
+    background-color: #e3d3d3;
+    margin: 0 auto;
+    display: flex;
+}
+#About-section .amit-img {
+  justify-items: center;
+}
+#About-section .text{
+    margin-left: 50px;
+    margin-top: 300px;
+}
+#About-sectoion .text h3{
+   
+    font-weight: 400;
+    font-size: 24px;
+  
+    margin-bottom: 10px;
+}
+#About-section .text h1{
+   
+    font-weight: 700;
+    font-size: 48px;
+ 
+    margin-bottom: 20px;
+}
+#About-section .text p{
+   
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+   
+    margin-bottom: 20px;
+}
+#About-section .text button{
+    width: 150px;
+    height: 50px;
+    background-color:rgb(255, 23, 23);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
